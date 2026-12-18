@@ -16,7 +16,7 @@ Slide presentasi berbasis web untuk proyek **SantapKu – FoodOrder**, aplikasi 
 - Navigasi dengan tombol keyboard, tombol di layar, atau geser (swipe) di perangkat sentuh
 - Animasi bertahap: poin dan kartu muncul satu per satu pada setiap tekanan tombol
 - Transisi antarslide, progress bar, dan penomoran slide
-- Dekorasi latar, mockup ponsel pada slide pembuka, dan ikon emoji
+- Dekorasi latar, logo Universitas Hasyim Asy’ari dan mockup ponsel melayang pada slide pembuka, serta ikon emoji
 - Responsif dan hanya satu berkas HTML (CSS dan JS sudah tertanam)
 
 ## ⌨️ Kontrol
